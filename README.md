@@ -1,5 +1,7 @@
 # 滑らかな三次超曲面のPoisson構造の代数的量子化
 
+**共同研究プロジェクト：大川新之介・植田一石。** 個々の論文の著者は別途確定する。
+
 2026-11-21 / v1。**研究の唯一の目標は、滑らかな三次超曲面のPoisson構造の代数的量子化です。** 三次以外への一般化や非可換モジュライの分類を独立目標にしません。
 
 再開時は [研究方針](00_research_plan.md) を最初に確認してください。現行論文は [papers/cubic-quantization.tex](papers/cubic-quantization.tex)（日本語LuaLaTeX、著者欄空欄）、現行研究ノートは [notes/cubic_quantization.md](notes/cubic_quantization.md)、先行文献の確認は [量子化参考文献](papers/quantization-references.tex)、監査ノートは [notes/quantization_audit.md](notes/quantization_audit.md) です。
